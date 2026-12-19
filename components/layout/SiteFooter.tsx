@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BrandLogoMark } from "@/components/layout/SiteHeader";
+import { VisitorCounter } from "@/components/layout/VisitorCounter";
 import { SITE_CONFIG } from "@/lib/seo/config";
 
 export function SiteFooter() {
@@ -98,7 +99,10 @@ export function SiteFooter() {
 
         <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-neutral-200/80 pt-6 text-xs text-neutral-500 sm:flex-row sm:items-center">
           <p>© 2026 WhatTheCat ({SITE_CONFIG.domain}). All rights reserved.</p>
-          <p>Canonical domain: {SITE_CONFIG.url}</p>
+          <div className="flex flex-wrap items-center gap-3">
+            <VisitorCounter />
+            <p>Canonical domain: {SITE_CONFIG.url}</p>
+          </div>
         </div>
       </div>
     </footer>

@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { MotionConfigRoot } from "@/components/ui/MotionConfigRoot";
 import { SiteFooter } from "@/components/layout/SiteFooter";
@@ -101,6 +102,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <div className="flex-1 flex flex-col">{children}</div>
           <SiteFooter />
         </MotionConfigRoot>
+        <Analytics />
       </body>
     </html>
   );
