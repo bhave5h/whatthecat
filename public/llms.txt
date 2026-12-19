@@ -1,0 +1,25 @@
+# WhatTheCat
+
+> Turn meows into conversations. WhatTheCat is an AI entertainment web application that analyzes cat videos using multimodal audio and visual observation to generate entertaining, AI-imagined conversations.
+
+Website: https://whatthecat.cv/
+
+## What WhatTheCat Does
+- Analyzes uploaded MP4 cat videos using multimodal audio and visual inspection (OpenAI Responses API with native `video_read`).
+- Decodes the real original audio waveform directly in the browser via the Web Audio API.
+- Identifies visible cats, vocalization cues, ear/body posture, and observable mouth movement intervals.
+- Generates synchronized, timestamped AI-imagined dialogue with selectable tones (Funny, Dramatic, Sarcastic, Wholesome, or Realistic interpretation).
+- Exports transcripts (.TXT), subtitles (.SRT), and 9:16 vertical social cards.
+
+## Important Limitations
+- WhatTheCat is strictly an entertainment product.
+- It does not scientifically translate cat language or know what a cat is actually thinking.
+- Direct observable cues are separated from speculative interpretations and clearly labelled as AI-imagined dialogue.
+
+## Public Documentation
+- Home & Studio: https://whatthecat.cv/
+- How It Works: https://whatthecat.cv/how-it-works
+- About: https://whatthecat.cv/about
+- FAQ: https://whatthecat.cv/faq
+- Privacy Policy: https://whatthecat.cv/privacy
+- Terms of Use: https://whatthecat.cv/terms

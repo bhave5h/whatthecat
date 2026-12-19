@@ -1,0 +1,29 @@
+# WhatTheCat — Full Product Documentation
+
+Canonical URL: https://whatthecat.cv/
+Tagline: What would your cat say? Turn meows into conversations.
+
+## Overview
+WhatTheCat is a multimodal AI cat video interpretation studio built for cat owners, pet creators, and internet culture. Users upload an MP4 video of one or more cats, acknowledge the mandatory entertainment disclaimer, and receive an interactive video-analysis workspace pairing synchronized subtitles with real audio waveform visualization and transparent behavioral notes.
+
+## Video Analysis Pipeline
+1. Client validation & metadata inspection: Checks MP4 format, file size limit (default 50 MB), and duration limit (default 60 seconds).
+2. Private transfer & server inspection: Uploads the clip privately and invokes OpenAI `gpt-6.3-astra` via the Responses API `video_read` tool (`execution: "server"`), returning Zod-validated structured JSON.
+3. Temporary file cleanup: Uploaded OpenAI Files API assets (`purpose: "user_data"`) and any temporary private storage blobs are deleted after processing completes or fails.
+4. Client media visualization: The browser decodes the genuine audio track using the Web Audio API (`decodeAudioData`) and extracts real sampled video frames via HTML5 Canvas.
+
+## Accuracy & Honesty Standards
+- WhatTheCat never claims to translate literal cat language.
+- Human facial-landmark models are never applied to cats, and synthetic mesh points are never fabricated.
+- Observed events (audible meows, open mouth in profile, ear direction) are presented separately from tentative interpretations ("may", "could") and AI-imagined dialogue.
+
+## Demo Experience
+Users can launch a clearly labelled `DEMO` workspace on https://whatthecat.cv/ without an API key, featuring a real Creative Commons sample cat video, real Web Audio waveform extraction, and pre-generated example annotations.
+
+## Public Pages
+- https://whatthecat.cv/
+- https://whatthecat.cv/how-it-works
+- https://whatthecat.cv/about
+- https://whatthecat.cv/faq
+- https://whatthecat.cv/privacy
+- https://whatthecat.cv/terms
